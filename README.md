@@ -4,6 +4,7 @@ ESP32와 GY-91(MPU9250) 센서로 만든 소형 쿼드콥터 비행 제어 펌�
 ESP32가 WiFi AP를 띄우고, 노트북 브라우저에서 키보드(WASD)로 조종합니다.
 자세 제어(PID), 자동 이륙/착륙, 촬영용 자동 비행까지 구현했고,
 자동 비행 테스트 중 충돌로 프로펠러와 모터 A가 손상되어 프로젝트를 마무리했습니다.
+([충돌 영상 보기](https://www.youtube.com/watch?v=IbS749rSdz4))
 
 ## 하드웨어
 
@@ -86,6 +87,10 @@ python analyze_log.py flight_log.csv --flight 2 --no-show
 9. 이륙 후 계속 올라가는 문제 → 높이 유지 보정 추가
 
 ## 마무리
+
+### 비행 영상 (충돌 장면)
+
+[![비행 중 충돌 영상](https://img.youtube.com/vi/IbS749rSdz4/0.jpg)](https://www.youtube.com/watch?v=IbS749rSdz4)
 
 자동 비행을 시험하던 중 기체가 부딪히면서 프로펠러가 충돌했고,
 그 뒤로 **모터 A가 소리만 나고 돌지 않게 되어** 비행을 더 진행하지 못했습니다.
